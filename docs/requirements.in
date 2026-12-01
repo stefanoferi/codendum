@@ -1,7 +1,7 @@
 # Documentation toolchain. Compile the pinned, hashed requirements.txt with:
 #   pip-compile --generate-hashes --allow-unsafe -o docs/requirements.txt docs/requirements.in
 sphinx==9.1.0
-myst-parser==5.1.0
+myst-parser==5.2.0
 furo==2025.12.19
 sphinx-sitemap==2.9.0
 sphinxext-opengraph==0.13.0
